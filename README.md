@@ -7,6 +7,7 @@ A few skills I use every day with Claude and other AI agents. Each one is a fold
 | [Half an Idea](skills/half-an-idea/SKILL.md) | Turns a rough thought into a minimum-sufficient brief, asks at most one question, and then does the work. It returns a reusable prompt only if you ask for one. | Explicit only: `/half-an-idea` or "wrangle this idea for me" |
 | [Gauntlet Loop](skills/gauntlet-loop/SKILL.md) | Pushes an ambitious goal through specialist builders and independent critics, measured against a real benchmark, until the work stops improving. | Explicit only: `/gauntlet-loop`. It can use a lot of capacity. |
 | [AI Ambition Coach](skills/ai-ambition-coach/SKILL.md) | Places an idea or workflow on a ten-level AI adoption ladder, explains why, and lays out stronger pathways with copyable prompts. | `/ai-ambition-coach`, or ask whether an idea is ambitious enough with AI |
+| [Code Compass](skills/code-compass/SKILL.md) | Audits code against approved product goals, evaluates coding-agent instructions, and reviews proposed features for fit. | `/code-compass`, or ask for a product and architecture alignment review |
 
 ## Install
 
@@ -16,7 +17,7 @@ Add this repository as a plugin marketplace, then install the skills:
 
 ```text
 /plugin marketplace add brycestuck/agent-skills
-/plugin install agent-skills@agent-skills
+/plugin install agent-skills@brycestuck-skills
 ```
 
 Or copy any skill folder into `~/.claude/skills/` for personal use, or into `.claude/skills/` inside a project.

@@ -1,22 +1,23 @@
 {
-  "name": "agent-skills",
+  "name": "brycestuck-skills",
   "owner": {
     "name": "Bryce Stuckenschneider"
   },
   "metadata": {
-    "description": "Everyday skills for Claude and other AI agents: idea briefing, critic-driven build loops, and AI ambition coaching.",
-    "version": "1.0.0"
+    "description": "Everyday skills for Claude and other AI agents that help brief ideas, review builds, coach AI ambition, and audit codebase alignment.",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "agent-skills",
-      "description": "Half an Idea, Gauntlet Loop, and AI Ambition Coach.",
+      "description": "Half an Idea, Gauntlet Loop, AI Ambition Coach, and Code Compass.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/half-an-idea",
         "./skills/gauntlet-loop",
-        "./skills/ai-ambition-coach"
+        "./skills/ai-ambition-coach",
+        "./skills/code-compass"
       ]
     }
   ]
