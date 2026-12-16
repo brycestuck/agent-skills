@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reference Analysis"
+  short_description: "Study reference videos and translate their techniques"
+  default_prompt: "Use $reference-analysis. Map this reference by shot and pitch an original treatment for my project."
+policy:
+  allow_implicit_invocation: true

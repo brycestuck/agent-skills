@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Director"
+  short_description: "Develop ideas, storyboards and timed rough cuts"
+  default_prompt: "Use $creative-director. Pitch three directions for this brief and storyboard the strongest one."
+policy:
+  allow_implicit_invocation: true

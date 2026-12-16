@@ -9,6 +9,10 @@ A few skills I use every day with Claude and other AI agents. Each one is a fold
 | [AI Ambition Coach](skills/ai-ambition-coach/SKILL.md) | Places an idea or workflow on a ten-level AI adoption ladder, explains why, and lays out stronger pathways with copyable prompts. | `/ai-ambition-coach`, or ask whether an idea is ambitious enough with AI |
 | [Code Compass](skills/code-compass/SKILL.md) | Audits code against approved product goals, evaluates coding-agent instructions, and reviews proposed features for fit. | `/code-compass`, or ask for a product and architecture alignment review |
 
+## Creative Studio
+
+[Build your AI video stack](guides/creative-studio.md): nine skills, three example stacks, and a copyable 20-second product-demo exercise. Start with [Creative Studio](skills/creative-studio/SKILL.md) to figure out what your cut actually needs, then bring in the right specialist.
+
 ## Install
 
 ### Claude Code
@@ -28,7 +32,7 @@ Zip a single skill folder (for example `skills/gauntlet-loop`) and upload it as 
 
 ### Codex and other agents
 
-Copy the skill folder into your agent's skills directory, for example `~/.codex/skills/`. Each skill includes `agents/openai.yaml` metadata for Codex.
+Copy the skill folder into your agent's skills directory, for example [`~/.agents/skills/` in Codex](https://learn.chatgpt.com/docs/build-skills). Each skill includes `agents/openai.yaml` metadata for Codex.
 
 ## Credits
 

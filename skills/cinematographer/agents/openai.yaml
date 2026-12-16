@@ -1,0 +1,6 @@
+interface:
+  display_name: "Cinematographer"
+  short_description: "Plan shots, direct lighting and compare camera choices"
+  default_prompt: "Use $cinematographer. Show how light, lens and framing could make this shot stronger."
+policy:
+  allow_implicit_invocation: true

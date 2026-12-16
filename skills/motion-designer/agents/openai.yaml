@@ -1,0 +1,6 @@
+interface:
+  display_name: "Motion Designer"
+  short_description: "Animate interfaces, explainers and editorial graphics"
+  default_prompt: "Use $motion-designer. Plan the beats and create an editable, frame-accurate animation of this change."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "3D Web Pipeline"
+  short_description: "Take a 3D model from Blender to a tested web experience"
+  default_prompt: "Use $3d-web-pipeline. Inspect and optimize this model, then compare it with the source in Three.js."
+policy:
+  allow_implicit_invocation: true

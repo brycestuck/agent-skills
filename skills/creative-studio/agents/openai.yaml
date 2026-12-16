@@ -1,0 +1,6 @@
+interface:
+  display_name: "Creative Studio"
+  short_description: "Find the best creative improvements for this project"
+  default_prompt: "Use $creative-studio. Remind me of all the creative skills and how they can improve the current idea."
+policy:
+  allow_implicit_invocation: true

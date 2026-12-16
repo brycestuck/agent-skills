@@ -4,20 +4,29 @@
     "name": "Bryce Stuckenschneider"
   },
   "metadata": {
-    "description": "Everyday skills for Claude and other AI agents that help brief ideas, review builds, coach AI ambition, and audit codebase alignment.",
-    "version": "1.1.0"
+    "description": "Agent skills for ideas, build reviews, AI ambition, codebase alignment, and AI video production.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "agent-skills",
-      "description": "Half an Idea, Gauntlet Loop, AI Ambition Coach, and Code Compass.",
+      "description": "Everyday agent skills plus Creative Studio, a nine-skill AI video toolkit.",
       "source": "./",
       "strict": false,
       "skills": [
         "./skills/half-an-idea",
         "./skills/gauntlet-loop",
         "./skills/ai-ambition-coach",
-        "./skills/code-compass"
+        "./skills/code-compass",
+        "./skills/creative-studio",
+        "./skills/creative-director",
+        "./skills/cinematographer",
+        "./skills/product-rendering",
+        "./skills/motion-designer",
+        "./skills/reference-analysis",
+        "./skills/sound-designer",
+        "./skills/render-qa",
+        "./skills/3d-web-pipeline"
       ]
     }
   ]

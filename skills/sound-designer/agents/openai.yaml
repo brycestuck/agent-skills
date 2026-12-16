@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sound Designer"
+  short_description: "Make a sound cue sheet, mix and check a video"
+  default_prompt: "Use $sound-designer. Map the sound cues, preserve speech and check the exported mix."
+policy:
+  allow_implicit_invocation: true

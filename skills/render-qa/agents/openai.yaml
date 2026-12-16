@@ -1,0 +1,6 @@
+interface:
+  display_name: "Render QA"
+  short_description: "Inspect the exported media and flag problems by time"
+  default_prompt: "Use $render-qa. Check the actual export, show the first material problem and verify the fix."
+policy:
+  allow_implicit_invocation: true

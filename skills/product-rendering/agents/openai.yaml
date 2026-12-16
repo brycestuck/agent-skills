@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product Rendering"
+  short_description: "Create realistic models, materials and product imagery"
+  default_prompt: "Use $product-rendering. Create a realistic studio view and show which details need source measurements."
+policy:
+  allow_implicit_invocation: true
