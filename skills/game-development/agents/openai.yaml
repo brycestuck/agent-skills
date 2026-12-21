@@ -1,0 +1,6 @@
+interface:
+  display_name: "Game Development"
+  short_description: "Build, tune and playtest a game one decision at a time"
+  default_prompt: "Use $game-development to playtest the first minute of my game and identify the first change worth trying."
+policy:
+  allow_implicit_invocation: true

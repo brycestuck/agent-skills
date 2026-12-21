@@ -8,10 +8,8 @@ A few skills I use every day with Claude and other AI agents. Each one is a fold
 | [Gauntlet Loop](skills/gauntlet-loop/SKILL.md) | Pushes an ambitious goal through specialist builders and independent critics, measured against a real benchmark, until the work stops improving. | Explicit only: `/gauntlet-loop`. It can use a lot of capacity. |
 | [AI Ambition Coach](skills/ai-ambition-coach/SKILL.md) | Places an idea or workflow on a ten-level AI adoption ladder, explains why, and lays out stronger pathways with copyable prompts. | `/ai-ambition-coach`, or ask whether an idea is ambitious enough with AI |
 | [Code Compass](skills/code-compass/SKILL.md) | Audits code against approved product goals, evaluates coding-agent instructions, and reviews proposed features for fit. | `/code-compass`, or ask for a product and architecture alignment review |
-
-## Creative Studio
-
-[Build your AI video stack](guides/creative-studio.md): nine skills, three example stacks, and a copyable 20-second product-demo exercise. Start with [Creative Studio](skills/creative-studio/SKILL.md) to figure out what your cut actually needs, then bring in the right specialist.
+| [Creative Studio](skills/creative-studio/SKILL.md) | Reviews a video idea or rough cut, picks what to keep and what to fix first, and recommends the right specialist from the [nine-skill video toolkit](guides/creative-studio.md). | `/creative-studio`, or ask “What would you change first in this cut?” |
+| [Game Development](skills/game-development/SKILL.md) | Turns a game idea into a playable first minute. For an existing game, it helps you find out why a jump feels unfair, a camera lurches, or a scene stutters. | `/game-development`, or ask “Play this level. Can you tell why you missed that jump?” |
 
 ## Install
 
@@ -38,8 +36,10 @@ Copy the skill folder into your agent's skills directory, for example [`~/.agent
 
 - **Gauntlet Loop** adapts Matt Shumer's Gauntlet Loop method. Original sources are listed in [source-notes.md](skills/gauntlet-loop/references/source-notes.md).
 - **AI Ambition Coach** builds on [The Eight Levels of AI Adoption](https://every.to/guides/the-eight-levels-of-ai-adoption) by Mike Taylor, Laura Entis, and Claude, and [The Next Two Levels of AI Adoption](https://every.to/also-true-for-humans/the-next-two-levels-of-ai-adoption) by Mike Taylor, both published by Every. The skill paraphrases the framework and adds its own coaching method.
+- **Creative Studio** draws on the work of the teams behind [Blender](https://www.blender.org/), [HyperFrames](https://github.com/heygen-com/hyperframes), [Remotion](https://www.remotion.dev/docs/), [FFmpeg](https://ffmpeg.org/) and [PySceneDetect](https://www.scenedetect.com/). The [video guide](guides/creative-studio.md) shows where each fits.
+- **Game Development** adapts the playtest brief in [PJ Accetturo’s GAME.md](https://gist.github.com/theatlas-hub/3b0c9acff4ae13ce65025151faa184ae). [Wood](https://x.com/woodxbt/status/2132507125611893195), [Thomas Ricouard](https://developers.openai.com/blog/how-to-build-games-with-astra) and [Matt Shumer](https://x.com/mattshumer_/status/2132208873868292126) shaped how it uses footage, performance measurements and independent reviews. [See the creators, examples and tests](skills/game-development/references/source-lessons.md).
 
-Neither skill is affiliated with or endorsed by the original authors.
+These skills are independent projects. No affiliation or endorsement is implied.
 
 ## License
 
