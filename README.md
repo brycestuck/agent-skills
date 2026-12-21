@@ -1,6 +1,6 @@
 # Agent Skills
 
-A few skills I use every day with Claude and other AI agents. Each one is a folder with a `SKILL.md` and supporting references, so it works anywhere that supports the Agent Skills format.
+A few skills I use every day in Codex and Claude Code. Each one is a folder with a `SKILL.md` and supporting references, so it works anywhere that supports the Agent Skills format.
 
 | Skill | What it does | How to use it |
 | --- | --- | --- |
