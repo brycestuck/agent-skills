@@ -4,13 +4,13 @@
     "name": "Bryce Stuckenschneider"
   },
   "metadata": {
-    "description": "Agent skills for ideas, build reviews, AI ambition, codebase alignment, video production and game development.",
-    "version": "1.3.0"
+    "description": "Agent skills for ideas, build reviews, AI ambition, codebase alignment, security reviews, video production and game development.",
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "agent-skills",
-      "description": "Everyday agent skills, the nine-skill Creative Studio video toolkit and Game Development for building and playtesting games.",
+      "description": "Everyday agent skills including Code Compass and Check Your Six, the nine-skill Creative Studio video toolkit and Game Development for building and playtesting games.",
       "source": "./",
       "strict": false,
       "skills": [
@@ -18,6 +18,7 @@
         "./skills/gauntlet-loop",
         "./skills/ai-ambition-coach",
         "./skills/code-compass",
+        "./skills/check-your-six",
         "./skills/creative-studio",
         "./skills/creative-director",
         "./skills/cinematographer",

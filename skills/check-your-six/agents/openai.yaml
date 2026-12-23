@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Your Six"
+  short_description: "Explain security tradeoffs before you build or ship"
+  default_prompt: "Use $check-your-six to review this release. Tell me what can go ahead, what should wait, why, and how to explain the decision to our client."
