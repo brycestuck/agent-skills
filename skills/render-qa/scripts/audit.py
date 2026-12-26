@@ -4,6 +4,7 @@ import argparse
 import json
 import math
 import re
+import shutil
 import subprocess
 import sys
 from fractions import Fraction
@@ -155,6 +156,9 @@ def main():
     p.add_argument("--max-bytes", type=int)
     p.add_argument("--audio", choices=["any", "required", "none"], default="any")
     args = p.parse_args()
+    missing = [tool for tool in ("ffmpeg", "ffprobe") if not shutil.which(tool)]
+    if missing:
+        p.error(f"{' and '.join(missing)} not found. Install FFmpeg 6 or later, then run this again.")
     if not args.file.is_file():
         p.error("Input must be a local file")
     if args.expect_size and not re.fullmatch(r"[1-9]\d*[xX][1-9]\d*", args.expect_size):
@@ -164,6 +168,8 @@ def main():
         p.error("Expected finite non-negative numbers")
     try:
         args.results.mkdir(parents=True, exist_ok=False)
+    except FileExistsError:
+        p.error(f"{args.results} already exists. Choose a new results directory.")
     except OSError as err:
         p.error(str(err))
     report = {"file": args.file.name, "decode": "unverified", "failures": []}

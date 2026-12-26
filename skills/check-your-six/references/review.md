@@ -25,7 +25,7 @@ Use all seven areas to orient a project review. Go deep where a wrong assumption
 - **Public website and form.** Separate public copy from submitted details. A public landing page can be correct while the form responses need a restricted inbox, a retention decision and a named owner.
 - **Leadership meeting.** A facilitator may edit decisions, a guest may read selected notes, and a recurring agenda may carry last week's items forward. Compare each audience with the generated handout and the next meeting, not just the current screen.
 - **Customer dashboard.** A connector may read every customer's totals to refresh a nightly report. That authority doesn't transfer to the person opening a chart. Identify which service applies the customer's scope to saved data and exports.
-- **Assistant with business tools.** When untrusted messages, private data and external communication meet, consider a draft-only tool, narrower data access or independent approval of the specific action. Explain any slower handoff. A prompt asking the model to behave is not an enforced permission.
+- **Assistant with business tools.** When untrusted messages, private data and external communication meet (Simon Willison calls this the [lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)), consider a draft-only tool, narrower data access or independent approval of the specific action. Explain any slower handoff. A prompt asking the model to behave is not an enforced permission.
 
 ## Set a proportionate condition
 

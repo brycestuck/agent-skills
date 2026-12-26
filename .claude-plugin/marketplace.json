@@ -1,16 +1,16 @@
 {
   "name": "brycestuck-skills",
   "owner": {
-    "name": "Bryce Stuckenschneider"
+    "name": "Trailblaze Labs (Bryce Stuckenschneider)"
   },
   "metadata": {
-    "description": "Agent skills for ideas, build reviews, AI ambition, codebase alignment, security reviews, video production and game development.",
-    "version": "1.4.0"
+    "description": "Trailblaze Labs skills for shaping ideas, raising AI ambition, checking product fit and security, building against a real benchmark, and making video and games.",
+    "version": "1.5.0"
   },
   "plugins": [
     {
       "name": "agent-skills",
-      "description": "Everyday agent skills including Code Compass and Check Your Six, the nine-skill Creative Studio video toolkit and Game Development for building and playtesting games.",
+      "description": "Fifteen skills that work alone or together: Half an Idea, AI Ambition Coach, Code Compass, Check Your Six, Gauntlet Loop, Game Development and the nine-skill Creative Studio video toolkit.",
       "source": "./",
       "strict": false,
       "skills": [

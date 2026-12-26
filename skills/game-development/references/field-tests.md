@@ -33,7 +33,9 @@ Give a player one shield and two turns against an opponent who signals a heavy a
 ## Is the engineering holding up?
 
 1. **Inspect a single event.** Record input, simulation time, relevant state, contact, camera, frame interval and result on a short local trace. Make the starting state reproducible. Use ordinary controls to confirm anything found with a debug shortcut.
-2. **Find the expensive moment.** Compare first visit, repeat visit, sustained play and a sudden reversal. Report the slowest frame, p95 and count above the project budget over equal durations. Check work before and after the visible hitch. Turn one suspect off, repeat and check instrumentation cost.
+2. **Find the expensive moment.** Compare first visit, repeat visit, sustained play and a sudden reversal. Report the slowest frame, the p95 frame time (95% of frames are at least this fast) and the count above the project budget over equal durations. Check work before and after the visible hitch. Turn one suspect off, repeat and check instrumentation cost.
 3. **Protect the rules.** Change frame cadence, inject a stall and lower rendering quality. A hit, near miss, timer, score and save should retain their meaning. Keep existing geometry until its replacement is ready. Profile cancelled work, retained resources and upload bursts.
 4. **Break and resume.** Use disposable profiles. Interrupt before and after a reward, retry, leave and reload. Check a second profile and any older save or replay affected. Test offline launch or multiple controllers when promised. Label simulation and physical hardware separately.
 5. **Leave a reproducible result.** Save a working revision, launch instructions, controls, test route and evidence of any remaining failure. For parallel work, set clear file ownership and rerun the combined route on the integrated build. For paid generation, identify the missing asset, cost, authorization and stopping point before spending.
+
+Several checks here build on ideas in GAME.md and other shared work. See the [source notes](source-lessons.md) for credits.

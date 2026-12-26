@@ -1,6 +1,10 @@
 ---
 name: creative-director
 description: "Develop distinct visual concepts, choose a treatment, storyboard a video or experience and plan a timed rough cut before production."
+license: MIT
+metadata:
+  author: Trailblaze Labs
+  source: https://github.com/brycestuck/agent-skills
 ---
 
 # Creative Director
@@ -28,4 +32,16 @@ Replace times and shots to suit the brief. For a software demo, show the origina
 
 ## Prove it cheaply
 
-Build a timed animatic with scratch audio and intentional holds. Watch muted at delivery size. Can a viewer identify the subject and outcome before the title explains them? Remove one cut and one line of copy, then put each back only if it clarifies something. Fix the first unclear beat before full rendering. For execution, carry forward shot IDs, source files and timings so revisions only affect the relevant shot. Keep proposed frames, rendered cuts and approved delivery distinct.
+Plan a timed animatic, a slideshow of rough stills with scratch audio, and include intentional holds. Build it when asked to produce. Otherwise hand over the shot table: shot ID, in and out, source file, what we see, what the viewer learns, sound cue and status. Watch muted at delivery size. Can a viewer identify the subject and outcome before the title explains them? Remove one cut and one line of copy, then put each back only if it clarifies something. Fix the first unclear beat before full rendering. For execution, carry forward shot IDs, source files and timings so revisions only affect the relevant shot. Keep proposed frames, rendered cuts and approved delivery distinct.
+
+## Working with the other video skills
+
+Part of a nine-skill video toolkit. It also works on its own.
+
+- **Take in and hand on** one shot table: shot ID, in and out, source file, what we see, what the viewer learns, sound cue and status. If one exists, add to it.
+- **Teach as you go.** Explain a production term in a few words the first time you use it, and say what to look or listen for.
+- **Order.** This goes first, apart from a quick phone test of the moment the video depends on. Everything after it depends on the point, the shots and the timing being settled.
+
+## About this skill
+
+A [Trailblaze Labs](https://trailblazelabs.ai) skill by Bryce Stuckenschneider, part of the [Creative Studio](https://github.com/brycestuck/agent-skills/blob/main/guides/creative-studio.md) toolkit we use and recommend to clients. No outside tool is required. To make it yours, swap the example table for the shape of a video your team makes often. MIT licensed.

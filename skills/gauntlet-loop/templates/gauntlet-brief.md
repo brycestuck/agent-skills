@@ -28,6 +28,10 @@ Quick, Standard, or Deep.
 
 How will we try the complete result the way a real person would?
 
+## Assumptions and Open Decisions
+
+What have we assumed, and what does the user still need to decide?
+
 ## Stop Conditions
 
 What must be true before we call it done, and what would require the user's decision?

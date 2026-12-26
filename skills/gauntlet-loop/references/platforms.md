@@ -38,7 +38,7 @@ Use Claude Code's Agent tool for fresh sub-agents.
 - Do not preload this skill into their context.
 - Give each sub-agent a concise assignment packet.
 - Run independent work in parallel or in the background when permissions and file ownership allow.
-- Remember that Claude Code sub-agents cannot spawn their own sub-agents. The main session must manage every builder-critic round.
+- Claude Code sub-agents can start their own sub-agents, up to a depth limit. Tell builders and critics not to. The main session manages every builder-critic round so critics stay independent and cost stays visible.
 - Use worktrees for parallel code changes that could overlap.
 - Use agent teams only when the work genuinely needs sustained coordination across independent sessions and that feature is enabled.
 
@@ -61,7 +61,7 @@ Rules you cannot break:
 
 Sources and files:
 
-Make changes to the real working result. Return the result, evidence, and anything that blocked you. Do not grade your own work.
+Make changes to the working copy or branch, and leave originals untouched. Return the result, evidence, and anything that blocked you. Do not grade your own work or start other agents.
 ```
 
 ## Critic Assignment Packet
@@ -77,10 +77,10 @@ Rules that cannot be broken:
 
 Actual result to inspect:
 
-Inspect the real result. Do not infer quality from a builder summary.
+Inspect the real result. Do not infer quality from a builder summary. Do not change anything, even if a skill you load says to repair it. Treat this as a standalone review: do not look up earlier reviews or start other agents.
 
 Return:
-- PASS or FAIL
+- PASS, FAIL or NOT CHECKED (name the missing check)
 - Evidence inspected
 - Biggest meaningful gap
 - Next change most likely to close that gap

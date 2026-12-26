@@ -4,11 +4,11 @@ Use this as the reference for names and boundaries. Apply the labels to an appro
 
 ## Source and adaptation
 
-Levels 1–8: Mike Taylor, Laura Entis, and Claude, [The Eight Levels of AI Adoption](https://every.to/guides/the-eight-levels-of-ai-adoption), Every.
+Levels 1–10: Mike Taylor, Laura Entis, and Claude, [The 10 Levels of AI Adoption](https://every.to/guides/the-ten-levels-of-ai-adoption), Every. First published as The Eight Levels of AI Adoption and updated in November 2026.
 
-Levels 9–10: Mike Taylor, [The Next Two Levels of AI Adoption](https://every.to/also-true-for-humans/the-next-two-levels-of-ai-adoption), Every, November 12, 2026.
+Levels 9–10 in depth: Mike Taylor, [The Next Two Levels of AI Adoption](https://every.to/also-true-for-humans/the-next-two-levels-of-ai-adoption), Every, November 12, 2026.
 
-Definitions below paraphrase the sources. Evidence tests, ambition judgments, examples, and pathway design are this skill's own coaching adaptation. This skill is not affiliated with or endorsed by Every. Treat the framework as a useful map rather than a standardized or empirically validated assessment instrument.
+Definitions below paraphrase the sources, and the reminder that a higher level isn't automatically better is Every's too. Evidence tests, ambition judgments, examples, and pathway design are Trailblaze's coaching adaptation. This skill is not affiliated with or endorsed by Every. Treat the framework as a useful map rather than a standardized or empirically validated assessment instrument.
 
 ## The map
 
@@ -29,11 +29,11 @@ Levels are not a requirement to accumulate every lower-level feature. Real workf
 
 ## Boundary tests
 
-- 1 versus 2: Producing document text in chat is still conversational output. Working with the person inside an artifact supports copilot behavior.
+- 1 versus 2: Producing document text in chat is still conversational output. Working with the person inside an artifact supports copilot behavior. Attaching files to a chat does not raise the level by itself. If AI then gathers, checks and finishes an agreed task before the person reviews it, that is level 4 behavior.
 - 2 versus 3: Editing alongside someone differs from being assigned a sequence of actions with checkpoints.
 - 3 versus 4: Intermediate execution approvals differ from completing an agreed task for final review. "Autopilot" does not mean unlimited authority or perfect reliability.
 - 4 versus 5: A single successful completion differs from a defined repeatable process with validation. A saved prompt or template alone is weak evidence for a workflow.
-- 5 versus 6: Repeatability concerns how work runs. Initiative concerns why it starts. A schedule can trigger assistance, but a schedule alone reveals little about the work performed. Classify described behavior and any mixed features.
+- 5 versus 6: Repeatability concerns how work runs. Initiative concerns why it starts. A schedule can trigger assistance, but a schedule alone reveals little about the work performed. The same report running every Friday is level 5. Noticing something midweek and raising it unasked is level 6. Classify described behavior and any mixed features.
 - 6 versus 7: Proactivity and multiple agents are different dimensions. Three unrelated open chats do not establish a managed, ongoing multi-agent approach.
 - 7 versus 8: A human coordinating specialists differs from an agent coordinating them. An orchestrator should assign, integrate, and check work; "act as a team" in one model response does not establish this.
 - 8 versus 9: Specialists executing one strategy differ from orchestrated teams pursuing competing strategies under shared evaluation rules.

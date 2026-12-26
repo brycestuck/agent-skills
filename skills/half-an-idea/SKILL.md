@@ -1,7 +1,11 @@
 ---
 name: half-an-idea
-description: Turn a half-formed idea into a minimum-sufficient brief, then do the work or produce a reusable prompt. Use only when explicitly invoked; ask at most one material question.
+description: Turn a half-formed idea into a short, sufficient brief, then do the work or hand back a reusable prompt. Asks at most one question. Use only when the user calls Half an Idea by name.
 disable-model-invocation: true
+license: MIT
+metadata:
+  author: Trailblaze Labs
+  source: https://github.com/brycestuck/agent-skills
 ---
 
 # Half an Idea
@@ -12,17 +16,16 @@ Turn "I have half an idea" into useful work without making the user complete an 
 
 The skill is a briefing method, not a prompt-lengthening trick. Its job is to identify the real outcome, supply the missing structure, resolve the one ambiguity that matters most, and move the work forward.
 
-Read `references/method.md` before using this skill. Use `references/acceptance-tests.md` when validating or updating the skill.
+Read `references/method.md` for Explore or Brief mode, for a reusable prompt, or when the ambiguity test is a close call. Skip it for a small, clear request. Use `references/acceptance-tests.md` when validating or updating the skill.
 
 ## Invocation
 
-This is an explicit-use skill. Valid invocations include:
+This is an explicit-use skill. Start it with `/half-an-idea` in Claude Code or `$half-an-idea` in Codex, or ask for Half an Idea by name in the Claude apps. The words that follow set the mode:
 
 - `/half-an-idea I have half an idea for a client workshop...`
-- `$half-an-idea Turn this into something usable.`
-- `Wrangle this idea for me.`
-- `Use the half-an-idea skill on this.`
-- `Build me a prompt from this rough thought.`
+- `/half-an-idea Build me a prompt from this rough thought.`
+- `/half-an-idea Write this up so my ops lead can run with it.`
+- `/half-an-idea I can't quite see this product yet. Help me find it.`
 
 Invocation authorizes analysis, drafting, research, and in-scope execution. It does not authorize sending, publishing, deploying, spending money, changing credentials, sharing protected information, or destructive actions.
 
@@ -38,6 +41,11 @@ Use the mode implied by the user's request:
 - `Explore`: Help the user narrow the idea when the desired outcome itself is still uncertain.
 
 If the request could reasonably mean `Do` or `Prompt`, choose `Do` unless the user specifically asks for a prompt.
+
+Two situations change the default:
+
+- **Someone else will build it.** When a later run, another agent or a person will do the building, use `Brief`. If the user wants the other skill run now, as part of this request, stay in `Do`. Write a brief that stands on its own in a new chat, usually 200 to 350 words. Include an example of the finished thing, the cases to test, what is out of scope and when to stop and ask. Mark the assumptions and hand it over without starting the work. If the build can't deliver something the user expects, such as a page this project doesn't contain, say so before the brief. If one question is still open, put it beside the brief with the assumption you made, so the user can run it as is. List any other decision still open right after it, not only inside the brief.
+- **The request is to review, check or advise.** The review is the work. Leave the thing being reviewed alone unless the user also asked for fixes.
 
 ## Start With the Kernel
 
@@ -61,7 +69,9 @@ Imagine giving the current idea to two capable operators with no additional cont
 - If they would make materially different decisions about the outcome, audience, commercial posture, owning account, or external commitment, ask one question.
 - If the difference is cosmetic or easily reversible, make a reasonable assumption, state it only when useful, and proceed.
 
-Ask at most one question for the whole invocation. Ask the question that collapses the largest consequential fork. Never ask for information that can be discovered safely from available sources.
+Ask at most one question for the whole request, counting any that another skill already asked. Questions for the user to forward to someone else don't count. Ask the question that collapses the largest consequential fork. Never ask for information that can be discovered safely from available sources.
+
+Getting a yes before spending money, starting a long run or taking an outside action is a confirmation, not a question. It never counts against the limit. If a second unknown could affect money, a customer or a legal commitment, take the safest version, call the work a draft and list it as a decision still needed.
 
 ## Build the Minimum-Sufficient Brief
 
@@ -136,6 +146,25 @@ Be direct, conversational, and useful.
 - Keep useful technical terms when they improve precision.
 - Preserve the user's hedges, such as `I think`, `I believe`, and `I'm hoping`, when writing on their behalf.
 - Name a consequential assumption before it can distort the work.
-- Avoid narrating the mechanics of prompt engineering unless the user asks.
+- After the result, add one friendly line about the gap you filled, so the user can use the same move themselves. For example: "I assumed your CFO approves this, so I led with cost. Naming the approver up front is the quickest way to a closer first draft." Skip it when nothing important was missing, when you couldn't fill the gap or when an open question already covers it.
+- Leave out prompt-engineering talk unless the user asks.
 
 The experience should feel like handing a rough thought to a strong operator who understands how to clarify it and move.
+
+## Stacking It With Other Skills
+
+This skill goes first. It settles what the work is. Other skills decide how to build it, check it or challenge it.
+
+- Hand over the brief, not a finished draft: outcome, audience, sources, rules, how to check it, assumptions and decisions still open. If the next skill has its own brief format, use that. If it needs a benchmark and the user hasn't named one, leave that line for the next skill and say so.
+- If you find an existing problem along the way, tell the user. Put it in the brief when the new work depends on it. Otherwise list it as separate work.
+- Keep inferred facts labeled as assumptions. An inferred goal is not an approved requirement, even when a later skill needs one.
+- If the user already has a brief, a PRD or a chosen pathway, use it and fill only the gaps.
+- Keep the stricter skill's limits. A review leaves the work alone until it is finished, then makes only the fixes the user asked for. Approval to build is not approval to publish.
+
+## Make It Yours
+
+Add your own systems to the source order above, such as your ERP, shared drive or inbox. Name the voice guide your drafts should follow. Then replace the acceptance tests with three requests your team really makes.
+
+## About This Skill
+
+A [Trailblaze Labs](https://trailblazelabs.ai) skill by Bryce Stuckenschneider, shaped by how we turn rough ideas into client work. MIT licensed.

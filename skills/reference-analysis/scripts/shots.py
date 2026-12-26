@@ -11,9 +11,14 @@ import sys
 
 # Limit FFmpeg-backed reads to local files, including media referenced by playlists.
 os.environ["OPENCV_FFMPEG_CAPTURE_OPTIONS"] = "protocol_whitelist;file"
-import cv2
-import numpy as np
-import scenedetect as sd
+try:
+    import cv2
+    import numpy as np
+    import scenedetect as sd
+except ImportError as missing:
+    sys.exit(f"Shot detection needs {missing.name}, which this Python does not have. In a virtual "
+             'environment run: python3 -m pip install "scenedetect>=0.7,<0.8" opencv-python numpy\n'
+             "You can also skip this script and note the cuts by hand.")
 
 
 def clock(seconds):

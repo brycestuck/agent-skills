@@ -16,7 +16,9 @@ if not bpy.app.background: p.error('Use a background Blender process.')
 s=bpy.context.scene
 s.frame_set(s.frame_current if args.frame is None else args.frame)
 lamp=s.objects.get(args.light)
-if lamp is None or lamp.type!='LIGHT' or s.camera is None: p.error('Need the named lamp and a camera.')
+lights=', '.join(sorted(o.name for o in s.objects if o.type=='LIGHT')) or 'none'
+if lamp is None or lamp.type!='LIGHT': p.error(f'No light named {args.light!r}. Lights in this scene: {lights}.')
+if s.camera is None: p.error('Set an active camera in the scene first.')
 if lamp.constraints or lamp.animation_data: p.error('Choose a lamp without its own constraints or animation.')
 if min(args.width,args.samples)<1: p.error('Width and samples must be positive.')
 args.new_folder.mkdir(parents=True,exist_ok=False)

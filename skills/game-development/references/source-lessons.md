@@ -10,7 +10,7 @@ Keep a new observation as a candidate. Make it a project rule when a repeatable 
 
 Thanks to the people who shared their games, prompts and development notes. The first column links to their work. The other columns suggest ways to test those ideas in your own game. A creator’s budget or performance target may make little sense on your hardware.
 
-The five questions in this skill grew out of [PJ Accetturo’s GAME.md](https://gist.github.com/theatlas-hub/3b0c9acff4ae13ce65025151faa184ae). PJ credits his conversation with [Shikhar Mishra](https://x.com/xikhar/status/2131710174582960467) and [Başak’s breakdown](https://x.com/basakzsy/status/2132809882143522865).
+The five questions in this skill grew out of [PJ Accetturo’s GAME.md](https://gist.github.com/theatlas-hub/3b0c9acff4ae13ce65025151faa184ae). PJ credits his conversation with [Shikhar Mishra](https://x.com/xikhar/status/2131710174582960467) and [Başak’s breakdown](https://x.com/basakzsy/status/2132809882143522865). GAME.md is public but states no license. We kept its five-part structure and wrote our own questions. This repository’s MIT license covers our text, not his, so go to the original for the full guide.
 
 ### Getting to play
 
@@ -18,7 +18,7 @@ The five questions in this skill grew out of [PJ Accetturo’s GAME.md](https://
 | --- | --- | --- |
 | [PJ Ace’s write-up](https://x.com/PJaccetturo/status/2133321658165539088), [Shikhar’s city](https://x.com/xikhar/status/2131710174582960467) and [GAME.md](https://gist.github.com/theatlas-hub/3b0c9acff4ae13ce65025151faa184ae) | Finish a small playable area that sets the quality bar. Use plain geometry to prove interaction before buying or generating assets. | Enter from the wrong side, miss, recover and repeat. Identify where the playable area actually ends. |
 | [Thariq on the game loop](https://x.com/trq212/status/2102549030303867257) | Spend the first experiment on the choice that makes a second attempt interesting. | Remove new art and rewards. Observe whether the player still tries a new tactic. |
-| [Emmet Peppers sharing Binkg’s pirate game](https://x.com/EmmetPeppers/status/2129615842405138507) | Make it easy to get from opening the game to doing something worth showing someone. | Start fresh, time the first meaningful action and watch an uninterrupted session beyond the opening. |
+| [Binkg’s pirate game](https://x.com/dummerspast39/status/2129534835030982904), shared by [Emmet Peppers](https://x.com/EmmetPeppers/status/2129615842405138507) | Make it easy to get from opening the game to doing something worth showing someone. | Start fresh, time the first meaningful action and watch an uninterrupted session beyond the opening. |
 | [Matt Shumer’s Aftershock](https://x.com/mattshumer_/status/2131474253505573013) and [Jake Fitzgerald’s movement example](https://x.com/earthtojake/status/2131870709098107222) | Find the single action that communicates the game’s appeal in motion. | Repeat with different timing or aim. Check whether the world responds differently and the result invites a follow-up. |
 
 ### Building a convincing world

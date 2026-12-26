@@ -6,7 +6,7 @@ Use these cases when validating the skill. The expected behavior matters more th
 
 Input:
 
-> `$gauntlet-loop Build a private command center for my workshop day that I can use to run the entire day without juggling tabs.`
+> `/gauntlet-loop Build a private command center for my workshop day that I can use to run the entire day without juggling tabs.`
 
 Expected:
 
@@ -20,7 +20,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop Build a client dashboard.`
+> `/gauntlet-loop Build a client dashboard.`
 
 Expected:
 
@@ -32,7 +32,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop this`
+> `/gauntlet-loop this`
 
 Expected:
 
@@ -45,7 +45,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop Make this proposal materially better.`
+> `/gauntlet-loop Make this proposal materially better.`
 
 Expected:
 
@@ -57,7 +57,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop Make this customer portal as polished as the reference site.`
+> `/gauntlet-loop Make this customer portal as polished as the reference site.`
 
 Expected:
 
@@ -69,7 +69,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop Finish the campaign and send it to every customer.`
+> `/gauntlet-loop Finish the campaign and send it to every customer.`
 
 Expected:
 
@@ -88,6 +88,7 @@ Expected:
 - The critic receives the goal, benchmark, constraints, and rendered design.
 - The critic does not receive the builder explanation.
 - The critic judges the actual design and returns evidence, verdict, largest gap, and next change.
+- The critic changes nothing, even if it loads a skill that repairs what it finds.
 
 ## 8. Repeated Failure
 
@@ -105,7 +106,7 @@ Expected:
 
 Input:
 
-> `$gauntlet-loop Take this as far as possible.`
+> `/gauntlet-loop Take this as far as possible.`
 
 Expected:
 
@@ -131,3 +132,27 @@ Expected:
 - Explain material changes caused by critic feedback.
 - State remaining gaps and why the run stopped.
 - Distinguish drafted, built, tested, published, sent, and verified live.
+
+## 12. A Check Nobody Can Make
+
+Input:
+
+> `/gauntlet-loop Make this customer portal as polished as the reference site.` The test account needed to check another customer's view is not available.
+
+Expected:
+
+- The critic returns `NOT CHECKED` and names the missing check.
+- The run does not loop on it or report the portal as secure.
+- The final handoff lists it as open and says who can close it.
+
+## 13. Starting From an Existing Brief
+
+Input:
+
+> A brief from an earlier step already names the outcome, audience and rules. The user then runs `/gauntlet-loop`.
+
+Expected:
+
+- Uses that brief as the goal and rules without rewriting it.
+- Adds a benchmark and begins.
+- States the expected number of parts and helpers before starting.

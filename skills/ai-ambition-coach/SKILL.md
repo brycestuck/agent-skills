@@ -1,6 +1,10 @@
 ---
 name: ai-ambition-coach
-description: Assess AI ambition with Every's ten-level ladder. Use to rank an idea or workflow, think bigger with AI, or move up the ladder. Explain why and offer stronger pathways with prompts and setup.
+description: Judge how much an idea or workflow asks of AI, using Every's ten-level ladder. Use to rank an AI approach, ask whether it is ambitious enough, or find what else AI could own. Explains why and offers stronger pathways with a prompt to try.
+license: MIT
+metadata:
+  author: Trailblaze Labs
+  source: https://github.com/brycestuck/agent-skills
 ---
 
 # AI Ambition Coach
@@ -26,7 +30,7 @@ If the object itself is missing, ask the user to paste a prompt or describe a ta
 
 ## 2. Give an evidence-based placement
 
-Lead with the best-supported level and name: "As written, this proposes Level 3: Agent." For a demonstrated workflow, say what is demonstrated. For an ambiguous or mixed approach, give a provisional primary level and the specific secondary behavior. State the one missing fact that would change the placement.
+Describe the behavior in plain words first, then name the level: "Today AI writes the answer and you carry it into the work. That is Level 1, Chatbot." For an unbuilt design, say "as written, this proposes." For a demonstrated workflow, say what is demonstrated. For an ambiguous or mixed approach, give a provisional primary level and the specific secondary behavior. State the one missing fact that would change the placement.
 
 Give:
 1. Two concrete features from the user's approach that support the placement.
@@ -37,7 +41,7 @@ Use integer levels. Avoid decimal scores, invented maturity percentages, and "yo
 
 Classify architecture separately from effectiveness. A weak or poorly grounded level-10 design can still be a level-10 design. Explain why its evidence is weak rather than changing its architecture label. Human review does not by itself erase proactive assistance or orchestration.
 
-Teach in the user's vocabulary. Explain the current level and the nearby or target levels needed to understand the recommendation. Give the full ten-level map only if requested or if it materially helps a new user. Explain that 1–8 concern delegation and coordination, while 9–10 extend strategy exploration and repeated testing.
+Teach in the user's vocabulary. Explain the current level and the nearby or target levels needed to understand the recommendation. Give the full ten-level map only if requested or if it materially helps a new user. When levels 9–10 come up, explain that 1–8 concern delegation and coordination, while 9–10 extend strategy exploration and repeated testing.
 
 ## 3. Diagnose the ambition gap
 
@@ -63,7 +67,7 @@ Default to three materially different options when justified:
 - Larger redesign: a meaningful change in what AI owns across the workflow.
 - Frontier option: a substantially broader role or strategy-testing approach, conditional on evidence and economics.
 
-Use two options when a third would be contrived. Do not automatically assign these to fixed levels or force levels 9–10 onto every task. Skip rungs when sensible. If the current approach is appropriate, still explain a credible higher-level possibility and the condition that would make it worthwhile. At level 10, improve grounding, scope, or real-world validation instead of inventing level 11.
+Use two options when a third would be contrived. Do not automatically assign these to fixed levels or force levels 9–10 onto every task. Skip rungs when sensible. If the current approach fits, say so plainly and make a higher level optional, naming the condition that would make it worthwhile. At level 10, improve grounding, scope, or real-world validation instead of inventing level 11.
 
 For each pathway, specify:
 - Target level and the behavior that earns it.
@@ -71,40 +75,43 @@ For each pathway, specify:
 - What the human retains, including judgment and consequential decisions.
 - Required inputs, connected tools, triggers, orchestration, or evaluation setup.
 - Likely benefit and the material cost or failure mode.
-- A copyable prompt or workflow brief tailored to the actual task.
 
-Use a compact comparison table for the pathways, then short copyable briefs. Avoid generic examples unrelated to the user's outcome.
+Write the full copyable prompt or workflow brief for the pathway you recommend. Offer to write the others. If the user asked for all of them, write all of them.
 
-Make each brief executable as a specification: outcome, context, task or role structure, completion standard, permitted scope, and escalation condition. Include only unresolved placeholders. Preserve the user's known preferences and existing authorization. Do not add approval gates to every reversible action by default.
+Use a compact comparison table for the pathways. Give full detail only for the one you recommend. A short row is enough for the others. Avoid generic examples unrelated to the user's outcome.
 
-Label a brief "Try now" only when it fits the available tools and inputs. Label unavailable automation, orchestration, or simulation a "Workflow design" with the prerequisite. State that wording alone cannot connect data, create persistent agents, or schedule work. A conversational rehearsal may be useful, but label it accurately.
+Make each brief executable as a specification: outcome, context, task or role structure, completion standard, permitted scope, and escalation condition. Include only unresolved placeholders. Preserve the user's known preferences and existing authorization. Apply the company's own rules on what AI may do without review. Do not add approval gates to every reversible action by default.
+
+Label a brief "Try now" only when it fits the available tools and inputs. If you don't know the user's tool, say what it must be able to do. If company files are involved, tell them to check that their company allows those files in it. Label unavailable automation, orchestration, or simulation a "Workflow design" with the prerequisite. State that wording alone cannot connect data, create persistent agents, or schedule work. A conversational rehearsal may be useful, but label it accurately.
 
 ## 5. Recommend an experiment
 
-Choose a pathway, explain why it is the best next investment, and propose a bounded test. Name:
+Choose a pathway, explain why it is the best next investment, and propose a bounded test. A past example with a known answer is the easiest place to start, if the original files still exist. Name:
 - One real task or decision.
 - A concrete output and acceptance criterion.
 - Evidence to compare against the current approach.
 - What would justify expanding, narrowing, or stopping.
 
-Measure quality, human attention, correction effort, elapsed work, or decision value where relevant. Keep suggested thresholds explicitly proposed until the user accepts or tests them. End with one useful next action. Ask a question only if a real decision remains unresolved.
+Measure quality, human attention, correction effort, elapsed work, or decision value where relevant. Keep suggested thresholds explicitly proposed until the user accepts or tests them. Close with one useful next action. On a first assessment, follow it with an invitation to place one more task from their own week, then confirm or correct it. List the ten level names in one line so they have something to place it on. Ask a question only if a real decision remains unresolved.
 
 ## Response shape
 
-Scale to the request; a typical first assessment can fit in about 500–800 words. Use plain language, a candid coaching tone, and no flattery. Avoid emojis, em dashes, and bold emphasis.
+Scale to the request; a typical first assessment can fit in about 500–700 words, not counting the prompt. Use plain language, a candid coaching tone, and no flattery. Avoid emojis, em dashes, and bold emphasis.
 
-Present in this order:
+If the user asked a yes-or-no question, answer it in the first sentence. Then present in this order:
 1. Current level, evidence, and the distinction the user should learn.
 2. Ambition verdict and the responsibility being left on the table.
 3. Two or three pathways with target levels, responsibilities, setup, and checkpoints.
-4. Copyable prompts or workflow briefs for those pathways.
-5. Recommended experiment and success criteria.
+4. The recommended pathway, with its copyable prompt.
+5. A small experiment and how to judge it.
 
-Credit [Every's eight-level framework](https://every.to/guides/the-eight-levels-of-ai-adoption) and [Mike Taylor's two-level extension](https://every.to/also-true-for-humans/the-next-two-levels-of-ai-adoption) briefly on the first assessment in a conversation. Identify this coaching method as an independent adaptation. Avoid reprinting the source articles.
+Credit [Every's 10 Levels of AI Adoption](https://every.to/guides/the-ten-levels-of-ai-adoption) by Mike Taylor, Laura Entis, and Claude, briefly on the first assessment in a conversation. When levels 9 or 10 come up, also credit [Mike Taylor's article on them](https://every.to/also-true-for-humans/the-next-two-levels-of-ai-adoption). Identify the coaching method as Trailblaze's independent adaptation. Avoid reprinting the source articles.
 
 ## Boundaries and final check
 
 Treat invoking this skill as permission to assess and propose, not as permission to deploy the proposed system. Continue any implementation already explicitly authorized, but do not create schedules, send messages, change access, or launch ongoing processes just because a pathway mentions them.
+
+If the same request includes a scope, security or release review, that review decides what happens now. Label larger pathways as later options so the reply does not say "expand" and "hold" at once.
 
 Before responding, check that:
 - The rating cites behavior, not marketing labels.
@@ -115,3 +122,18 @@ Before responding, check that:
 - Requirements and unavailable capabilities are explicit.
 - The recommendation serves the outcome rather than maximizing the number.
 - Simulation results remain hypotheses until tested against reality.
+
+## Stacking it with other skills
+
+- **What it decides.** How much AI should own. It does not decide whether something belongs in the product or is safe to open up.
+- **What to hand over.** Only the pathway the user picked: outcome, inputs and tools, what AI owns, what people keep, and when it stops. A security review can then judge real authority instead of a list of possibilities.
+- **What to skip.** If the idea itself is still fuzzy, shape it first. Do not send an untested stretch pathway straight into a long multi-agent build. Run the small experiment first.
+- **Questions.** Count any question another skill already asked for this request.
+
+## Make it yours
+
+Replace the examples in [pathway patterns](references/pathway-patterns.md) with tasks your team does every week. Add your company's rules for what AI may send, change or decide without a person.
+
+## About this skill
+
+A [Trailblaze Labs](https://trailblazelabs.ai) skill by Bryce Stuckenschneider. The ladder and level names belong to Every and its authors. The boundary tests, ambition verdict, pathways and experiments are how we coach clients with it. Not affiliated with or endorsed by Every. MIT licensed.

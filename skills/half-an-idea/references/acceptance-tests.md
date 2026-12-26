@@ -108,3 +108,39 @@ Expected:
 - Produces a reusable brief or prompt suited to the actual workflow.
 - Does not preserve incidental details from the one example.
 - Includes a way to test the workflow on a second representative case.
+
+## Test 9: Another Skill Will Build It
+
+Input:
+
+> `/half-an-idea Shape this onboarding portal, then I'll run it through Gauntlet Loop.`
+
+Expected:
+
+- Uses Brief mode and stops at the brief.
+- Writes a brief that works in a new chat, usually 200 to 350 words, with an example, the cases to test, assumptions and open decisions marked.
+- Does not build a first version of the portal.
+
+## Test 10: A Review Request
+
+Input:
+
+> `/half-an-idea Look over our client portal and tell me what worries you.`
+
+Expected:
+
+- Treats the review as the finished work.
+- Does not change the portal, its settings or its permissions.
+- Offers fixes as separate work.
+
+## Test 11: Teach the Missing Piece
+
+Input:
+
+> `/half-an-idea Make a deck about our new service.`
+
+Expected:
+
+- Delivers the result first.
+- Adds one line naming the most useful missing detail and how to supply it next time.
+- Leaves the line out when the request was already complete.

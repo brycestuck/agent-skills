@@ -1,6 +1,6 @@
 # Pathway patterns
 
-Use these patterns to generate task-specific alternatives. They are examples of this skill's coaching method, not additional claims by Every.
+Use these patterns to generate task-specific alternatives. They are examples of Trailblaze's coaching method, not additional claims by Every.
 
 ## Increase the responsibility before polishing the prompt
 

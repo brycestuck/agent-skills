@@ -1,6 +1,10 @@
 ---
 name: motion-designer
 description: "Animate typography, interfaces, charts and video with frame-based timing. Use HyperFrames, Remotion, Three.js, After Effects or an existing project timeline."
+license: MIT
+metadata:
+  author: Trailblaze Labs
+  source: https://github.com/brycestuck/agent-skills
 ---
 
 # Motion Designer
@@ -15,13 +19,23 @@ Start from the communication job. For UI, preserve cause and effect. For an expl
 
 ## Local rendering choices
 
-Use the tools already installed in the project. Read official documentation for the installed versions. Work on trusted projects and avoid executing reference code. Do not install tools, upload media or start paid jobs without authorization.
+Use the tools already installed in the project. Read official documentation for the installed versions. Work on trusted projects and avoid executing reference code. Do not install tools, upload media or start paid jobs without authorization. To trim and order live clips, use the editor the user already has, including the one on their phone. The tools below are for graphics and animation.
 
-- **[HyperFrames](https://github.com/heygen-com/hyperframes)** for timed HTML, GSAP and overlays. Validate the composition with the installed CLI, then render a short sample before producing the full cut.
-- **Remotion** for parameterized React compositions. See the [Remotion docs](https://www.remotion.dev/docs/). Use `useCurrentFrame()` and `useVideoConfig()` for motion. Compare two input sets, including a long label. Confirm the operating entity's [license eligibility](https://www.remotion.dev/docs/license/faq) before business use. Never assume a personal evaluation covers client automation.
+- **[HyperFrames](https://github.com/heygen-com/hyperframes)** for timed HTML, GSAP and overlays. Run the installed CLI's `lint` command on the composition and check `render --help` for options, then render a short sample before producing the full cut.
+- **Remotion** for parameterized React compositions. See the [Remotion docs](https://www.remotion.dev/docs/). Use `useCurrentFrame()` and `useVideoConfig()` for motion. Compare two input sets, including a long label. Confirm your company's [license eligibility](https://www.remotion.dev/docs/license/faq) before business use. Never assume a personal evaluation covers client automation.
 - **After Effects** when the source is an AEP. Work on a copy. List compositions and missing fonts, footage and plugins first. Use JSX for editable edits. Use the installed `aerender` on a named composition to a fresh destination, test a short range and inspect its log. Premiere can take over for a hands-on editorial pass.
 - **Blender** for geometric movement, occlusion, parallax and changing reflections. Use real object and camera transforms. Render image sequences for costly shots.
 
-If the project's reviewed dependencies already include HyperFrames, run its `lint` command in the composition directory before rendering. Use your installed version’s `render --help` for output and render options.
-
 Verify the output path is unused. Scrub backward and forward, compare duplicate renders at the same frame, review captions on a phone, and watch once muted. Inspect the actual encoded first and last frames. Keep editable source and media references with the cut.
+
+## Working with the other video skills
+
+Part of a nine-skill video toolkit. It also works on its own.
+
+- **Take in and hand on** one shot table: shot ID, in and out, source file, what we see, what the viewer learns, sound cue and status. If one exists, add to it.
+- **Teach as you go.** Explain a production term in a few words the first time you use it, and say what to look or listen for.
+- **Order.** After the shots exist, before the final mix. Moving a cut after sound is placed means placing it twice.
+
+## About this skill
+
+A [Trailblaze Labs](https://trailblazelabs.ai) skill by Bryce Stuckenschneider, part of the [Creative Studio](https://github.com/brycestuck/agent-skills/blob/main/guides/creative-studio.md) toolkit we use and recommend to clients. It builds on [HyperFrames](https://github.com/heygen-com/hyperframes) by HeyGen, [Remotion](https://www.remotion.dev/docs/), [GSAP](https://gsap.com/), [Three.js](https://threejs.org/), Blender and Adobe After Effects. Each keeps its own license, and Remotion requires a paid one for businesses with more than three employees. To make it yours, set your frame rate, caption style and safe areas once and reuse them. MIT licensed.

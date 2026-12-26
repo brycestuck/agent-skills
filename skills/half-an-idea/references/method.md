@@ -45,7 +45,7 @@ The user needs a portable instruction for another AI, agent, project, or tool. R
 
 ### Brief
 
-The work needs stakeholder alignment, delegation, or later execution. Produce a concise brief with decision points, owner, dependencies, definition of done, and validation.
+The work needs stakeholder alignment, delegation, or later execution. Produce a concise brief: outcome, audience, sources, rules, how to check it, assumptions and decisions still open. Add an owner and dependencies when more than one person is involved.
 
 ### Explore
 
@@ -95,7 +95,7 @@ Weak questions ask the user to do the agent's job:
 - a list of fields that can be inferred;
 - preferences that affect polish but not the decision.
 
-If one question cannot resolve every unknown, ask the most consequential one and make safe assumptions for the rest.
+If one question cannot resolve every unknown, ask the most consequential one and make safe assumptions for the rest. Unknowns that touch money, a customer or a legal commitment are not safe to assume. List them as decisions still open.
 
 ## 5. Translate Tacit Judgment
 
@@ -156,3 +156,11 @@ Validation:
 ```
 
 Do not automatically expose this block to the user in `Do` mode.
+
+## Related Reading
+
+These are not sources for this skill. They are good next steps if you want to understand why it works.
+
+- [The XY Problem](https://xyproblem.info/) explains how people ask about an attempted solution instead of the real problem. Pairs with section 1.
+- [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) from Anthropic describes a good task as one two experts would judge the same way. Pairs with the ambiguity test.
+- [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) from Anthropic includes a "show it to a colleague" check you can run on any prompt.

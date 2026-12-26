@@ -1,19 +1,19 @@
 # Gauntlet Loop Method
 
-## Source-Derived Core
+## The Core, From Matt Shumer
 
-Matt Shumer's method is a lead-agent workflow:
+Summarized from [his guide](https://somethingbig.ai/gauntlet-loop):
 
 1. Give the agent an ambitious goal rather than prescribing the implementation.
 2. Give it a real example or measurable standard it can inspect.
 3. Let the lead agent decide how to split the goal into parts that can be improved separately.
-4. Give each part to a builder and a separate critic with fresh context.
+4. Pair each part's builder with a critic who starts fresh and has no stake in the work.
 5. Make the critic inspect the real output and compare it directly with the standard.
-6. When the work loses, identify the biggest remaining gap and send it back for another round.
+6. When the work loses, name the gap that matters most, fix it, and judge again.
 7. Continue until the result reaches the bar, the user stops, or further improvement is not worth the cost.
-8. After parallel work, use a fresh whole-result review to smooth conflicts and test the complete workflow.
+8. Optionally, after a wave of parallel work, have a fresh agent smooth the whole result so the parts fit together.
 
-The method depends more on the loop and the quality bar than on phrases such as "utterly perfect."
+Our reading: the method depends more on the loop and the quality bar than on phrases such as "utterly perfect."
 
 ## What Makes a Good Goal
 
@@ -97,8 +97,9 @@ These safeguards extend the original method for real projects with real constrai
 
 - Goal clarity before fan-out.
 - One useful coaching question instead of an intake form.
+- A `NOT CHECKED` verdict, so a critic never has to guess.
 - A validity critic alongside the quality critic.
 - Explicit authority and external-action boundaries.
-- A real end-to-end test after the parts are combined.
+- A real end-to-end workflow test after the parts are combined.
 - Clear depth and stop conditions.
 - A final handoff that separates drafted, built, tested, published, sent, and verified live.

@@ -1,18 +1,22 @@
 ---
 name: gauntlet-loop
-description: Run an ambitious goal through a multi-agent build, critique, and improvement loop with concrete standards. Use only when explicitly invoked because it can use substantial capacity.
+description: Run an ambitious goal through specialist builders and independent critics, judged against a real benchmark, until the work stops improving. Starts many agents and can use a lot of capacity, so use only when the user calls Gauntlet Loop by name.
 disable-model-invocation: true
+license: MIT
+metadata:
+  author: Trailblaze Labs
+  source: https://github.com/brycestuck/agent-skills
 ---
 
 # Gauntlet Loop
 
-An independent adaptation of Matt Shumer's Gauntlet Loop method. See `references/source-notes.md` for the original sources.
+A Trailblaze adaptation of [Matt Shumer's Gauntlet Loop](https://somethingbig.ai/gauntlet-loop). See `references/source-notes.md` for the original sources and what we changed.
 
 ## Purpose
 
 Turn an ambitious goal into work that keeps getting challenged and improved instead of stopping at the first plausible result.
 
-Stay close to the original Gauntlet Loop method:
+The core is Matt's: split the work, build it, judge it, repeat. Steps 1 and 7 are where we add the most.
 
 1. Get clear on the goal.
 2. Find something real that shows what great looks like.
@@ -26,12 +30,11 @@ Read `references/method.md` before running the skill. Read `references/platforms
 
 ## Invocation
 
-This is an explicit-use skill. Valid invocations include:
+This is an explicit-use skill. Start it with `/gauntlet-loop` in Claude Code or `$gauntlet-loop` in Codex, or ask for Gauntlet Loop by name in the Claude apps:
 
-- `$gauntlet-loop Build a private command center for my workshop day.`
-- `/gauntlet-loop Make this learner flow genuinely production-ready.`
-- `Run the current project through a Gauntlet Loop.`
-- `Gauntlet this.`
+- `/gauntlet-loop Build a private command center for my workshop day.`
+- `/gauntlet-loop Make this learner flow hold up for a first-time user.`
+- `/gauntlet-loop this` (uses the goal from the current conversation)
 
 Explicit invocation authorizes native sub-agent delegation only within the user's stated goal and existing permissions. It does not authorize publishing, sending, deploying, spending money, changing credentials, sharing protected data, or destructive actions.
 
@@ -42,9 +45,10 @@ Do not fan out work until the goal is clear enough to guide the critics.
 The user does not have to write a formal goal statement:
 
 - If the invocation contains a clear goal, restate it in one sentence and proceed.
+- If a brief, approved product goals or a feature decision already exists, use it for the goal and rules. Add only what is missing, which is usually the benchmark.
 - If the user invokes the skill mid-thread, infer the goal from the current conversation and state the interpretation.
 - If there are multiple materially different goals, ask one question.
-- If one answer would make a vague goal substantially better, ask that one useful question.
+- If one answer would make a vague goal substantially better, ask that one useful question. Skip it when a finished brief or another skill already asked.
 - Do not give the user an intake form or make them supply the mechanics from the original prompt.
 
 Use this opening pattern when helpful:
@@ -61,14 +65,14 @@ If no question is needed, say what standard will be used and begin.
 
 Find a concrete bar the agents can inspect. Prefer, in order:
 
-1. A real reference the user supplied.
+1. A real reference the user supplied, including their own best past work, such as the proposal that won.
 2. A live product, document, workflow, or result that represents the target quality.
 3. Objective tests, measurements, source requirements, or operating outcomes.
 4. A small bundle of references that captures both quality and function.
 
 Do not use "make it amazing," "production-ready," or the builder's confidence as the standard.
 
-If the user did not provide a benchmark, choose or propose one that plays the same role that real Call of Duty played in the original Gauntlet prompt. Explain the choice in one sentence. Ask before using a benchmark only when the choice would materially change the direction, commercial posture, or result.
+If the user did not provide a benchmark, choose a real example the critic can open and compare against. Explain the choice in one sentence. Ask before using a benchmark only when the choice would materially change the direction, commercial posture, or result.
 
 The benchmark can be aspirational. Its job is to keep the agents from stopping when the work is merely good for AI.
 
@@ -85,7 +89,9 @@ Good parts are:
 - testable or reviewable on their own;
 - independent enough to run in parallel when useful.
 
-Keep tightly connected work together. Do not split the task merely to create more agents.
+Keep tightly connected work together with one owner. Do not split the task merely to create more agents. If one part sets the timing, layout or scope for another, run them in order.
+
+When a full version is expensive to make, loop on one proof piece first. Show it to the user before building the rest.
 
 ### 2. Give each part to a fresh specialist
 
@@ -97,7 +103,7 @@ Give each builder only the context needed for its part:
 - the benchmark or test that matters;
 - the location of the real working artifact.
 
-Tell the builder to inspect and change the actual work. Do not ask it to produce a plan when the assignment is to build.
+Tell the builder to inspect and change the actual work, in a working copy or branch, and to leave originals and masters untouched. Do not ask it to produce a plan when the assignment is to build.
 
 ### 3. Use a separate critic
 
@@ -119,10 +125,14 @@ Do not give the critic:
 
 Ask the critic to return:
 
-- `PASS` or `FAIL`;
+- `PASS`, `FAIL` or `NOT CHECKED`, naming any check it could not make;
 - the evidence it inspected;
 - the biggest meaningful gap;
 - the next change most likely to close that gap.
+
+A pass covers this goal and this benchmark. It is never a security, legal or release approval. Run a missing check if you can. Otherwise carry it to the final handoff instead of sending the builder after it.
+
+Critics judge and never repair, even when a skill they load says to fix what it finds.
 
 Use a blind A/B comparison when practical. If it is not practical, require an independent comparison against the same standard.
 
@@ -135,11 +145,13 @@ A polished result can still be wrong or broken. Use two review lanes when the wo
 
 Neither critic can pass a summary written by the builder. They must inspect the real thing.
 
+If the work says something that isn't true yet, such as a feature that doesn't exist or a rule the product breaks, leave that line out and tell the user what has to be true before it goes back in.
+
 ### 5. Keep improving the biggest gap
 
-Send the critic's largest meaningful gap back to the builder. The builder fixes that gap, then a fresh critic checks the new result.
+Send the critic's largest meaningful gap back to the builder. The builder fixes that gap, then a fresh critic checks the new result. If the critic passed the work and the gap is minor, fix it once and move on, or list it as remaining.
 
-Do not stop after a fixed number of rounds. Continue while meaningful improvement is happening and the run remains within the user's scope and depth.
+Let progress decide when to stop, not a round count picked in advance. Continue while the gap is closing and the run stays within the user's scope, depth and budget.
 
 Reconsider the benchmark, task split, or approach when:
 
@@ -151,7 +163,7 @@ Reconsider the benchmark, task split, or approach when:
 
 ### 6. Put the pieces together and test the whole thing
 
-After a major wave, use a fresh reviewer to inspect the complete result:
+After a major wave, use a fresh reviewer to inspect the complete result. When the work has only one part, the final critic check covers this too:
 
 - Does it feel and function like one coherent thing?
 - Did separately improved pieces introduce conflicts?
@@ -165,8 +177,8 @@ Run the actual workflow whenever possible. For software, use the intended routes
 
 If the user specifies a depth, follow it:
 
-- `Quick`: Apply the method to the few highest-impact gaps. Be clear that this is a limited Gauntlet.
-- `Standard`: Default. Use parallel work where it helps and continue until material gaps are closed or progress stalls.
+- `Quick`: Apply the method to the few highest-impact gaps. Usually one builder, one or two critics and one round of fixes. Be clear that this is a limited Gauntlet, and keep the account of how it was checked to three or four lines.
+- `Standard`: Default. Use parallel work where it helps and continue until material gaps are closed or progress stalls. Before starting, say how many parts and helpers you expect to use. After two critic rounds, report what improved and how many helpers have run so far.
 - `Deep`: A sustained run with a durable progress record. Confirm before beginning a run that could consume substantial time, model limits, paid services, or an overnight session.
 
 Do not begin an open-ended or expensive deep run merely because the goal is ambitious.
@@ -224,9 +236,24 @@ Include:
 
 1. What was built, decided, or improved.
 2. The benchmark used.
-3. What the critics rejected and how it changed.
+3. What the critics rejected or asked to improve, how it changed, and what to ask for up front next time so the first draft clears that bar.
 4. What was tested in the real workflow.
-5. Remaining gaps or risks.
+5. Remaining gaps or risks, including anything marked `NOT CHECKED`.
 6. Why the run stopped.
 
 Distinguish drafted, built, tested, published, sent, and verified live.
+
+## Stacking It With Other Skills
+
+- **Before the run,** bring in what is already settled: a brief, approved product goals, or access rules from a security design review. Those become rules the builders cannot break.
+- **During the run,** keep critics light. Do not repeat a full product audit, paired evaluation or security review every round.
+- **After the run,** do the security or product-fit review once, on the finished version. Give that reviewer the `NOT CHECKED` list.
+- **The user starts this skill.** Another skill can suggest it, but the user has to call it, and a yes to an earlier step does not cover the cost of this one.
+
+## Make It Yours
+
+Keep a short list of benchmarks your team respects: a competitor's page, your best proposal, a report the board praised. Set your own default depth. Add the approvals your company requires to the rules builders cannot break.
+
+## About This Skill
+
+A [Trailblaze Labs](https://trailblazelabs.ai) skill by Bryce Stuckenschneider, built on Matt Shumer's method and shaped by our client work. We added the goal check, the validity critic, depth levels, authority limits and the full workflow test. Not affiliated with or endorsed by Matt Shumer. MIT licensed.
