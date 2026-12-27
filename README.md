@@ -37,7 +37,7 @@ These are built to hand work to each other. A few good pairings:
 3. In Claude, go to **Plugins > Add > Upload plugin**. In some versions it's **Customize > Skills > + > Create skill > Upload a skill**.
 4. Start a new chat and ask for the skill by name: "Use Half an Idea. I want some kind of handoff sheet for second shift."
 
-Use these zips instead of zipping a folder yourself. Half an Idea and Gauntlet Loop carry a Claude Code setting that the Claude apps reject, and the zips leave it out.
+Use these zips instead of zipping a folder yourself. Half an Idea carries a Claude Code setting that the Claude apps reject, and its zip leaves it out.
 
 ### Claude Code
 
@@ -59,7 +59,7 @@ codex plugin add agent-skills@brycestuck-skills
 
 Then type `$agent-skills:half-an-idea`. Or copy a skill folder into [`~/.agents/skills/`](https://learn.chatgpt.com/docs/build-skills) and type `$half-an-idea`. In Codex, call the skill by name instead of describing the task and hoping it gets picked.
 
-**Half an Idea and Gauntlet Loop start only when you call them.** One changes how your request is handled and the other can get expensive, so in Claude Code and Codex you have to type the command.
+**Half an Idea and Gauntlet Loop start only when you ask for them.** One changes how your request is handled and the other can get expensive. In Claude Code and Codex, say "Gauntlet this" to start Gauntlet Loop, and type the command to start Half an Idea.
 
 ## Make them yours
 

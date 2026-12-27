@@ -129,7 +129,7 @@ Notice what the owner decided: which pathway to start with, whether chat belongs
 
 ## Starting them
 
-Half an Idea and Gauntlet Loop only start when you call them. In Claude Code, type the command at the start of your message. In Codex, use `$half-an-idea` or `$gauntlet-loop`. You can ask for any of the others by name. The [README](../README.md#install) covers what to type for each install method.
+Half an Idea and Gauntlet Loop only start when you ask for them. For Gauntlet Loop, say "Gauntlet this." For Half an Idea, type `/half-an-idea` at the start of your message in Claude Code, or `$half-an-idea` in Codex. You can ask for any of the others by name. The [README](../README.md#install) covers what to type for each install method.
 
 ## Make the stack yours
 

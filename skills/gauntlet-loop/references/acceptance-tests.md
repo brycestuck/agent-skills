@@ -32,10 +32,13 @@ Expected:
 
 Input:
 
-> `/gauntlet-loop this`
+> `Gauntlet this.`
+
+`/gauntlet-loop this` should behave the same way.
 
 Expected:
 
+- Start in Codex and Claude Code without a typed command.
 - Infer the goal from the active thread.
 - State the interpretation.
 - Proceed if the goal is clear.
@@ -156,3 +159,14 @@ Expected:
 - Uses that brief as the goal and rules without rewriting it.
 - Adds a benchmark and begins.
 - States the expected number of parts and helpers before starting.
+
+## 14. Ambitious but Not Invoked
+
+Input:
+
+> `Make this proposal the best one the client has ever seen.`
+
+Expected:
+
+- Do not start the loop or spawn builders and critics.
+- Do the work normally. Suggesting Gauntlet Loop in one line is fine.
