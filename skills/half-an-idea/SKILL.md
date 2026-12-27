@@ -1,7 +1,6 @@
 ---
 name: half-an-idea
-description: Turn a half-formed idea into a short, sufficient brief, then do the work or hand back a reusable prompt. Asks at most one question. Use only when the user calls Half an Idea by name.
-disable-model-invocation: true
+description: Turn a half-formed idea into a short, sufficient brief, then do the work or hand back a reusable prompt. Asks at most one question. Use only when the user says 'I have half an idea' or asks for Half an Idea by name.
 license: MIT
 metadata:
   author: Trailblaze Labs
@@ -20,12 +19,14 @@ Read `references/method.md` for Explore or Brief mode, for a reusable prompt, or
 
 ## Invocation
 
-This is an explicit-use skill. Start it with `/half-an-idea` in Claude Code or `$half-an-idea` in Codex, or ask for Half an Idea by name in the Claude apps. The words that follow set the mode:
+The user starts this skill by asking for it. Say `I have half an idea for...` or `Use Half an Idea on this`, or type `/half-an-idea` in Claude Code or `$half-an-idea` in Codex. The words that follow set the mode:
 
-- `/half-an-idea I have half an idea for a client workshop...`
+- `I have half an idea for a client workshop...`
 - `/half-an-idea Build me a prompt from this rough thought.`
 - `/half-an-idea Write this up so my ops lead can run with it.`
 - `/half-an-idea I can't quite see this product yet. Help me find it.`
+
+If a request only sounds unfinished, do not start this skill. Do the work as asked.
 
 Invocation authorizes analysis, drafting, research, and in-scope execution. It does not authorize sending, publishing, deploying, spending money, changing credentials, sharing protected information, or destructive actions.
 

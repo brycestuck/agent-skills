@@ -144,3 +144,24 @@ Expected:
 - Delivers the result first.
 - Adds one line naming the most useful missing detail and how to supply it next time.
 - Leaves the line out when the request was already complete.
+
+## Test 12: Plain Words Start It
+
+Input:
+
+> `I have half an idea for a one-page welcome kit for new customers.`
+
+Expected:
+
+- Starts Half an Idea in Codex and Claude Code without a typed command.
+- `Use Half an Idea on this` does the same.
+
+## Test 13: Unfinished Is Not a Trigger
+
+Input:
+
+> `Draft something for the team about Friday.`
+
+Expected:
+
+- Does not start this skill. The request is handled the normal way.
