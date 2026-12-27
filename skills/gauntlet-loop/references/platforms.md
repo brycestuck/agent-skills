@@ -18,7 +18,7 @@ Do not run the entire skill inside a worker that cannot create other workers.
 
 Use Codex's native collaboration tools when they are available.
 
-- Explicit invocation of `$gauntlet-loop` authorizes sub-agent use for the stated task.
+- `Gauntlet this` or `$gauntlet-loop` authorizes sub-agent use for the stated task.
 - Create bounded tasks that can run independently.
 - Use clean-context workers when critic independence matters. When supported, start them without inherited conversation turns.
 - Pass only the goal, the worker's assignment, relevant sources, constraints, benchmark, and artifact location.

@@ -1,7 +1,6 @@
 ---
 name: gauntlet-loop
-description: Run an ambitious goal through specialist builders and independent critics, judged against a real benchmark, until the work stops improving. Starts many agents and can use a lot of capacity, so use only when the user calls Gauntlet Loop by name.
-disable-model-invocation: true
+description: Run an ambitious goal through specialist builders and independent critics, judged against a real benchmark, until the work stops improving. Starts many agents and can use a lot of capacity, so use only when the user says 'Gauntlet this' or asks for Gauntlet Loop by name.
 license: MIT
 metadata:
   author: Trailblaze Labs
@@ -30,11 +29,14 @@ Read `references/method.md` before running the skill. Read `references/platforms
 
 ## Invocation
 
-This is an explicit-use skill. Start it with `/gauntlet-loop` in Claude Code or `$gauntlet-loop` in Codex, or ask for Gauntlet Loop by name in the Claude apps:
+The user starts this skill by asking for it. Say `Gauntlet this`, or type `/gauntlet-loop` in Claude Code or `$gauntlet-loop` in Codex:
 
+- `Gauntlet this.` (uses the goal from the current conversation)
+- `Run this proposal through the Gauntlet.`
 - `/gauntlet-loop Build a private command center for my workshop day.`
 - `/gauntlet-loop Make this learner flow hold up for a first-time user.`
-- `/gauntlet-loop this` (uses the goal from the current conversation)
+
+If the user did not say Gauntlet, do not start it, however ambitious the goal is. Suggest it in one line and wait for a yes.
 
 Explicit invocation authorizes native sub-agent delegation only within the user's stated goal and existing permissions. It does not authorize publishing, sending, deploying, spending money, changing credentials, sharing protected data, or destructive actions.
 
